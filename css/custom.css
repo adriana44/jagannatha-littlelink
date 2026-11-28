@@ -1,0 +1,80 @@
+.button-stack .button {
+  background: rgba(92, 207, 214, 0.08) !important;
+  color: #5ccfd6 !important;
+  border: 1px solid rgba(92, 207, 214, 0.35) !important;
+  border-left: 6px solid var(--accent, #5ccfd6) !important;
+  transition: all 0.2s ease;
+  /* text-shadow: 0 0 8px color-mix(in srgb, var(--accent, #5ccfd6) 65%, transparent); */
+}
+
+.button-stack .button:hover {
+  background: rgba(92, 207, 214, 0.18) !important;
+  border-color: var(--accent, #5ccfd6) !important;
+  box-shadow: 0 0 16px color-mix(in srgb, var(--accent, #5ccfd6) 50%, transparent);
+  transform: translateY(-2px);
+  /* text-shadow: 0 0 12px color-mix(in srgb, var(--accent, #5ccfd6) 90%, transparent); */
+}
+
+.button-stack .button .icon {
+  filter: brightness(0) invert(1);
+}
+
+/* Brand accents */
+.button-bandcamp  { --accent: #1da0c3; }
+.button-spotify   { --accent: #1ed760; }
+.button-yt-alt,
+.button-yt        { --accent: #ff3b3b; }
+.button-instagram { --accent: #e1306c; }
+.button-faceb     { --accent: #1877f2; }
+.button-default   { --accent: #e0902f; }
+
+html {
+  background: #001d2b !important; /* use your darker cloud color */
+}
+
+body {
+  background: transparent !important;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background: url("../images/textured-bg.jpg") center / cover no-repeat;
+}
+
+@font-face {
+  font-family: 'Shrikhand';
+  src: url('../fonts/shrikhand-latin-400-normal.woff2') format('woff2');
+  font-weight: 400;
+  font-display: swap;
+}
+
+h2, h3 {
+  font-family: 'Shrikhand', serif !important;
+  font-weight: 400;
+  letter-spacing: 0.02em;
+}
+
+:root {
+  --font-main: 'Shrikhand', serif;
+}
+
+/* Band description + button names */
+/* .column > p {
+  font-family: var(--font-main) !important;
+  font-weight: 500;
+  letter-spacing: 0.05em;
+} */
+
+/* .button-stack .button {
+  font-family: var(--font-main) !important;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-shadow: 0 0 8px color-mix(in srgb, var(--accent, #5ccfd6) 65%, transparent);
+} */
+
+/* .button-stack .button:hover {
+  text-shadow: 0 0 12px color-mix(in srgb, var(--accent, #5ccfd6) 90%, transparent);
+} */
